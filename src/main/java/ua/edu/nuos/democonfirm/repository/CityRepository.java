@@ -1,0 +1,7 @@
+package ua.edu.nuos.democonfirm.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import ua.edu.nuos.democonfirm.entity.City;
+
+public interface CityRepository extends JpaRepository<City, Integer> {
+}
